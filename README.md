@@ -23,7 +23,7 @@
 
 Because modern PC processors and target console hardware share the **x86-64** architecture, title machine code executes directly on the host CPU at native speed. VAGE provides the underlying runtime, OS services, virtualized storage, and real-time GPU/shader translation pipeline required to run complex open-world titles on Windows 11.
 
-CREDITS: Vage is party built on ZslayersHQ's Alfred build. All credits for what he has done for us goes to him and his community and the ones he credited in his software
+> **CREDITS:** Vage is party built on ZslayersHQ's Alfred build. All credits for what he has done for us goes to him and his community and the ones he credited in his software
 which is a VIctory fork by Marvisak and its contributors, The community forks of Foxhound, And VIctory Nvida. VIctory-ALFRED Builds upon all three.
 
 ### What VAGE Provides
